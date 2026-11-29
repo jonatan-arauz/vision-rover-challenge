@@ -1,6 +1,6 @@
 <div align="center">
 
-# Vision Rover Challenge · EV4
+# Vision Rover Challenge · EU24
 
 **Dos rovers autónomos que reparten tres cubos en diez minutos, sin comunicarse entre sí y sin intervención humana.**
 
