@@ -392,7 +392,7 @@ Desarrollado por el equipo **EU24** para el Vision Rover Challenge de la Univers
 
 | Integrante | Rol |
 |---|---|
-| Jónatan Arauz Jarquín · [@MementoMoriX29](https://github.com/MementoMoriX29) | Desarrollador |
+| Jónatan Arauz Jarquín · [@jonatan-arauz](https://github.com/jonatan-arauz) | Desarrollador |
 
 ---
 
